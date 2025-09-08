@@ -5,14 +5,14 @@ const chartData = {
     {
       label: "Продажі за останній місяць",
       data: [150, 220, 180, 200, 250, 300, 280, 350, 400, 380, 420, 450, 500, 550, 600, 650, 700, 750, 800, 850, 900, 950, 1000, 1050, 1100, 1150, 1200, 1250, 1300, 1350],
-      backgroundColor: "#2196f3",
+      backgroundColor: "#bccddbff",
       borderColor: "#2196f3",
       borderWidth: 1,
     },
   ],
 };
 const salesChart = new Chart(ctx, {
-  type: 'bar',
+  type: 'line',
   data: chartData,
   options: {
     responsive: true, // щоб графік підлаштовувався під вікно
